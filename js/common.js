@@ -39,13 +39,7 @@ function saveCart(cart) {
   updateCartBadge();
 }
 
-function addToCart(productId) {
-  const cart = getCart();
-  const line = cart.find((l) => l.id === productId);
-  if (line) line.qty += 1; else cart.push({ id: productId, qty: 1 });
-  saveCart(cart);
-  showToast('Added to cart');
-}
+
 
 function cartCount() {
   return getCart().reduce((n, l) => n + l.qty, 0);
@@ -88,7 +82,6 @@ function renderHeader() {
   document.body.prepend(header);
 
   const logoutBtn = document.getElementById('logout-btn');
-  if (logoutBtn) logoutBtn.addEventListener('click', logout);
   updateCartBadge();
 }
 
