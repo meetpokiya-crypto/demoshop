@@ -75,7 +75,7 @@ function renderHeader() {
       ${link('cart.html', 'Cart <span class="badge" id="cart-count">0</span>', 'nav-cart')}
       ${link('contact.html', 'Contact', 'nav-contact')}
       ${user
-        ? `<span class="welcome" id="welcome-user">Hi, ${user.name}</span>
+        ? `<span class="welcome" id="user-greeting">Welcome, ${user.name}</span>
            <button class="btn btn-link" id="logout-btn">Logout</button>`
         : link('login.html', 'Login', 'nav-login')}
     </nav>`;

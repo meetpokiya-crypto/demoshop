@@ -4,8 +4,8 @@
 
 | ID | Name | Steps |
 |---|---|---|
-| TC-01 | Login with valid user | Open `login.html` → type `demo@shop.test` in `#login-email` → type `Demo@123` in `#login-password` → click `#login-btn` → check `#welcome-user` shows "Hi, Demo User" |
-| TC-02 | Login with wrong password | Open `login.html` → type valid email and wrong password → click `#login-btn` → check `#login-error` says "Invalid email or password." |
+| TC-01 | Login with valid user | Open `login.html` → type `demo@shop.test` in `#email-input` → type `Demo@123` in `#password-input` → click `#login-action` → check `#user-greeting` shows "Welcome, Demo User" |
+| TC-02 | Login with wrong password | Open `login.html` → type valid email and wrong password → click `#login-action` → check `#login-error` says "Invalid email or password." |
 | TC-03 | Search products | Open `products.html` → type "watch" in `#search-input` → check only "Smart Watch" is shown |
 | TC-04 | Filter and sort products | Open `products.html` → choose "Fashion" in `#category-filter` → choose "Price: Low to High" in `#sort-select` → check order |
 | TC-05 | Add to cart and update quantity | Open `products.html` → click `#add-to-cart-p1` → open `cart.html` → click `#qty-plus-p1` → check `#qty-p1` is 2 and the total updates |
