@@ -1,6 +1,6 @@
 // Products page: search, category filter and sort.
 document.addEventListener('DOMContentLoaded', () => {
-  const search = document.getElementById('search-box');
+  const search = document.getElementById('find-products');
   const category = document.getElementById('category-filter');
   const sort = document.getElementById('sort-select');
   const grid = document.getElementById('product-grid');
