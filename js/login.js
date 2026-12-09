@@ -3,7 +3,7 @@ const DEMO_USER = { email: 'demo@shop.test', password: 'Demo@123', name: 'Demo U
 
 document.addEventListener('DOMContentLoaded', () => {
   const form = document.getElementById('login-form');
-  const email = document.getElementById('login-email');
+  const email = document.getElementById('email-input');
   const password = document.getElementById('login-password');
   const error = document.getElementById('login-error');
   const toggle = document.getElementById('toggle-password');
